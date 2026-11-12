@@ -1,6 +1,22 @@
 # Hi, I'm Štěpán Rotrekl 👋
 
-**QA Automation Engineer** transitioning from automotive quality to software — building modern, production-ready test frameworks.
+**QA Tester with a background in automotive testing, currently expanding my skills in software testing and test automation through personal projects.
+
+Interested in API testing, UI automation, SQL and software quality.
+
+🛠️ Technologies & Tools
+
+Testing: Manual Testing, API Testing, UI Testing
+
+Automation: Python, Pytest, Playwright
+
+API Tools: Postman, HTTPX
+
+Databases: SQL, PostgreSQL
+
+CI/CD & Reporting: Git, GitHub Actions, Allure
+
+Other: TypeScript, Docker, Security Testing
 
 ---
 
@@ -45,10 +61,29 @@ End-to-end UI & REST API test suite on **SauceDemo** and **Restful Booker**.
 
 ---
 
-### 🤖 [Market Intelligence Dashboard](https://github.com/Srotrekl/Market_intelligence)
-Multi-agent AI market analysis dashboard — **live at [market-intelligence-opal.vercel.app](https://market-intelligence-opal.vercel.app)**
+### 🌐 RESTful Booker API Tests
 
-> Stack: Next.js 14 · TypeScript · Google Gemini · CoinGecko API
+Automated REST API testing using Python and pytest.
+
+- GET, POST, PUT, PATCH, DELETE
+- Positive and negative test scenarios
+- Pydantic, Faker, Allure
+- Docker and CI/CD
+
+[View repository →](https://github.com/Srotrekl/restful-booker-api-tests)
+
+---
+
+### 🗄️ SQL E-shop Testing
+
+Database testing using PostgreSQL and Python.
+
+- SQL queries: SELECT, JOIN, GROUP BY
+- Data validation
+- Automated tests with pytest
+- GitHub Actions
+
+[View repository →](https://github.com/Srotrekl/SQL-eshop-testing)
 
 ---
 
