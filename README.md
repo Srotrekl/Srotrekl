@@ -1,89 +1,62 @@
 # Hi, I'm Štěpán Rotrekl 👋
 
-**QA Tester with a background in automotive testing, currently expanding my skills in software testing and test automation through personal projects.
+**QA Tester | 2.5 years automotive ECU testing | Python · pytest · Playwright (self-study projects)**
+
+QA Tester with a background in automotive testing, currently expanding my skills in software testing and test automation through personal projects.
 
 Interested in API testing, UI automation, SQL and software quality.
 
-🛠️ Technologies & Tools
+## 🛠️ Technologies & Tools
 
-Testing: Manual Testing, API Testing, UI Testing
-
-Automation: Python, Pytest, Playwright
-
-API Tools: Postman, HTTPX
-
-Databases: SQL, PostgreSQL
-
-CI/CD & Reporting: Git, GitHub Actions, Allure
-
-Other: TypeScript, Docker, Security Testing
+- **Testing:** Manual Testing, API Testing, UI Testing
+- **Automation:** Python, pytest, Playwright
+- **API Tools:** Postman, HTTPX
+- **Databases:** SQL, PostgreSQL
+- **CI/CD & Reporting:** Git, GitHub Actions, Allure
+- **Other:** TypeScript, Docker, Security Testing
 
 ---
 
-## 🛠 Stack
+## 🔍 Main Projects
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat&logo=playwright&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+These are self-study projects built with AI assistance (Claude Code).
 
----
+### [llm_qa_playground](https://github.com/Srotrekl/llm_qa_playground)
+Tests of LLM behaviour against selected OWASP LLM Top 10 risks: prompt injection, jailbreak, PII leakage and hallucination.
 
-## 🔍 Featured Projects
+- 111 tests, run against a local Ollama model (llama3.2:1b)
+- CI runs lint, evaluator unit tests and API tests. Behaviour tests are run locally.
 
-### 🔐 [Security-test-suite](https://github.com/Srotrekl/Security-test-suite)
-**102 automated security tests** covering the OWASP Top 10 (2021) against OWASP Juice Shop.
+> Stack: `pytest` · `httpx` · `Pydantic` · `Ollama` · `Allure` · `GitHub Actions`
 
-| Category | Tests |
-|---|---|
-| SQL Injection | ✅ |
-| XSS (Reflected + DOM) | ✅ |
-| Broken Authentication / JWT | ✅ |
-| IDOR | ✅ |
-| Security Headers | ✅ |
-| CORS Misconfiguration | ✅ |
-| Rate Limiting | ✅ |
-| Sensitive Data Exposure | ✅ |
-| Clickjacking | ✅ |
+### [restful-booker-api-tests](https://github.com/Srotrekl/restful-booker-api-tests)
+REST API tests for the Restful Booker demo API.
 
-> Stack: `pytest` · `httpx` · `Playwright` · `Allure` · `GitHub Actions`
+- 54 tests: smoke, regression, negative, edge case and data driven
+- Response validation with Pydantic, test data from Faker
+- CI on Python 3.11, 3.12 and 3.13, plus a Postman collection run with Newman
 
----
+> Stack: `pytest` · `requests` · `Pydantic` · `Faker` · `Allure` · `Docker` · `GitHub Actions`
 
-### 🧪 [QA Automation Showcase](https://github.com/Srotrekl/QA_automation_showase)
-End-to-end UI & REST API test suite on **SauceDemo** and **Restful Booker**.
+### [QA_automation_showcase](https://github.com/Srotrekl/QA_automation_showcase)
+UI and REST API tests on SauceDemo and Restful Booker.
 
-- Page Object Model architecture
-- pytest + Playwright (UI) · requests (API)
-- Allure reporting · CI/CD via GitHub Actions
-- 39 tests: smoke, regression, negative
+- 41 tests with Page Object Model
+- Documented bug report for a SauceDemo demo account
 
----
+> Stack: `pytest` · `Playwright` · `requests` · `Allure` · `GitHub Actions`
 
-### 🌐 RESTful Booker API Tests
+### [Security-test-suite](https://github.com/Srotrekl/Security-test-suite)
+Security tests for OWASP Juice Shop, an intentionally vulnerable application.
 
-Automated REST API testing using Python and pytest.
+- 102 tests (API and UI) mapped to OWASP Top 10 (2021) categories
+- Known findings are tracked as expected failures, so CI flags changes in behaviour
 
-- GET, POST, PUT, PATCH, DELETE
-- Positive and negative test scenarios
-- Pydantic, Faker, Allure
-- Docker and CI/CD
+> Stack: `pytest` · `httpx` · `Playwright` · `Docker` · `GitHub Actions`
 
-[View repository →](https://github.com/Srotrekl/restful-booker-api-tests)
-
----
-
-### 🗄️ SQL E-shop Testing
-
-Database testing using PostgreSQL and Python.
-
-- SQL queries: SELECT, JOIN, GROUP BY
-- Data validation
-- Automated tests with pytest
-- GitHub Actions
-
-[View repository →](https://github.com/Srotrekl/SQL-eshop-testing)
+### Other projects
+- [SQL-eshop-testing](https://github.com/Srotrekl/SQL-eshop-testing): PostgreSQL tests with pytest
+- [k6-performance-showcase](https://github.com/Srotrekl/k6-performance-showcase): k6 performance test scripts
 
 ---
 
@@ -94,4 +67,4 @@ Database testing using PostgreSQL and Python.
 
 ---
 
-*Open to QA Automation / SDET roles — Czech Republic & remote*
+*Open to QA / Test Engineer roles, Czech Republic and remote*
