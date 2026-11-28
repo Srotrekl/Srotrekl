@@ -21,6 +21,15 @@ Interested in API testing, UI automation, SQL and software quality.
 
 These are self-study projects built with AI assistance (Claude Code).
 
+### [QA_automation_showcase](https://github.com/Srotrekl/QA_automation_showcase)
+UI tests on SauceDemo and REST API tests on Restful Booker.
+
+- 81 tests: 56 API and 25 UI, with Page Object Model and Pydantic response validation
+- CI runs API tests on Python 3.11 to 3.13, UI tests on Chromium and Firefox, and a Postman collection
+- Documented bug report for a SauceDemo demo account
+
+> Stack: `pytest` · `Playwright` · `requests` · `Pydantic` · `Allure` · `GitHub Actions`
+
 ### [llm_qa_playground](https://github.com/Srotrekl/llm_qa_playground)
 Tests of LLM behaviour against selected OWASP LLM Top 10 risks: prompt injection, jailbreak, PII leakage and hallucination.
 
@@ -28,23 +37,6 @@ Tests of LLM behaviour against selected OWASP LLM Top 10 risks: prompt injection
 - CI runs lint, evaluator unit tests and API tests. Behaviour tests are run locally.
 
 > Stack: `pytest` · `httpx` · `Pydantic` · `Ollama` · `Allure` · `GitHub Actions`
-
-### [restful-booker-api-tests](https://github.com/Srotrekl/restful-booker-api-tests)
-REST API tests for the Restful Booker demo API.
-
-- 54 tests: smoke, regression, negative, edge case and data driven
-- Response validation with Pydantic, test data from Faker
-- CI on Python 3.11, 3.12 and 3.13, plus a Postman collection run with Newman
-
-> Stack: `pytest` · `requests` · `Pydantic` · `Faker` · `Allure` · `Docker` · `GitHub Actions`
-
-### [QA_automation_showcase](https://github.com/Srotrekl/QA_automation_showcase)
-UI and REST API tests on SauceDemo and Restful Booker.
-
-- 41 tests with Page Object Model
-- Documented bug report for a SauceDemo demo account
-
-> Stack: `pytest` · `Playwright` · `requests` · `Allure` · `GitHub Actions`
 
 ### [Security-test-suite](https://github.com/Srotrekl/Security-test-suite)
 Security tests for OWASP Juice Shop, an intentionally vulnerable application.
@@ -57,6 +49,7 @@ Security tests for OWASP Juice Shop, an intentionally vulnerable application.
 ### Other projects
 - [SQL-eshop-testing](https://github.com/Srotrekl/SQL-eshop-testing): PostgreSQL tests with pytest
 - [k6-performance-showcase](https://github.com/Srotrekl/k6-performance-showcase): k6 performance test scripts
+- [restful-booker-api-tests](https://github.com/Srotrekl/restful-booker-api-tests): the original API test project, now also part of QA_automation_showcase
 
 ---
 
