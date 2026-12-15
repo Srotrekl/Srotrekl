@@ -1,6 +1,6 @@
 # Hi, I'm Štěpán Rotrekl 👋
 
-**QA Tester | 2.5 years automotive ECU testing | Python · pytest · Playwright (self-study projects)**
+**QA Tester | almost 3 years of testing (automotive ECU) | Python · pytest · Playwright (self-study projects)**
 
 QA Tester with a background in automotive testing, currently expanding my skills in software testing and test automation through personal projects.
 
@@ -20,6 +20,15 @@ Interested in API testing, UI automation, SQL and software quality.
 ## 🔍 Main Projects
 
 These are self-study projects built with AI assistance (Claude Code).
+
+### [Firefly-III-QA-Automation](https://github.com/Srotrekl/Firefly-III-QA-Automation)
+QA automation of Firefly III, a real open-source personal finance app, run in Docker with PostgreSQL. Live dashboard: [srotrekl.github.io/Firefly-III-QA-Automation](https://srotrekl.github.io/Firefly-III-QA-Automation)
+
+- 237 API, UI and database tests in the latest green CI run (Firefly III 6.7.14), UI tests on Chromium and Firefox
+- 13 documented findings with steps and evidence, plus one security issue reported privately to the maintainer under its security policy
+- CI on every push and PR builds and publishes the test dashboard
+
+> Stack: `Playwright` · `TypeScript` · `Docker` · `PostgreSQL` · `GitHub Actions`
 
 ### [QA_automation_showcase](https://github.com/Srotrekl/QA_automation_showcase)
 UI tests on SauceDemo and REST API tests on Restful Booker.
@@ -47,6 +56,7 @@ Security tests for OWASP Juice Shop, an intentionally vulnerable application.
 > Stack: `pytest` · `httpx` · `Playwright` · `Docker` · `GitHub Actions`
 
 ### Other projects
+- [QA-Learning-Hub](https://qa-learning-hub.vercel.app): interactive QA automation portfolio site
 - [SQL-eshop-testing](https://github.com/Srotrekl/SQL-eshop-testing): PostgreSQL tests with pytest
 - [k6-performance-showcase](https://github.com/Srotrekl/k6-performance-showcase): k6 performance test scripts
 - [restful-booker-api-tests](https://github.com/Srotrekl/restful-booker-api-tests): the original API test project, now also part of QA_automation_showcase
